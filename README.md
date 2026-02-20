@@ -1185,10 +1185,6 @@ bot-gpt-backend/
 └── README.md                      # This file
 ```
 
-## 📄 License
-
-This project is proprietary to BOT Consulting.
-
 ## 👤 Author & Acknowledgments
 
 **Developed for**: BOT Consulting AI Engineer Case Study  
